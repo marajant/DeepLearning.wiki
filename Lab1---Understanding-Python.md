@@ -26,5 +26,6 @@
 ![image 6-2](https://github.com/marajant/DeepLearning/blob/master/Lab1/Documentation/image%206-2.png)
 #### By utilizing different tags we can access different content on a given webpage
 
+![video](https://github.com/marajant/DeepLearning/blob/master/Lab1/Documentation/Screen%20Recording%202019-02-13%20at%209.07.48%20PM.mov) 
 
 #### In order to show our understanding of tuples and lists, we passed in a list and of values that we have learned this far include utilizing tuples, lists, dictionaries, getting input from the use,python programming.
