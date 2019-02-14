@@ -8,6 +8,12 @@
 
 ![image 3](https://github.com/marajant/DeepLearning/blob/master/Lab1/Documentation/image%203.PNG)
 ![image 4](https://github.com/marajant/DeepLearning/blob/master/Lab1/Documentation/image%204.png)
+
+![image 5](https://github.com/marajant/DeepLearning/blob/master/Lab1/Documentation/image%205.png)
+
+![image 5-1](https://github.com/marajant/DeepLearning/blob/master/Lab1/Documentation/image%205-1.png)
+
+![image 5-2](https://github.com/marajant/DeepLearning/blob/master/Lab1/Documentation/image%205-2.png)
 ## Introduction
 ## Objectives
 ## Approaches/Methods
