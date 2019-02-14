@@ -4,9 +4,9 @@
 
 ![image 1](https://github.com/marajant/DeepLearning/blob/master/Lab1/Documentation/image%201.png)
 
-![image 2](https://github.com/marajant/DeepLearning/blob/master/Lab1/Documentation/image%203.png)
+![image 2](https://github.com/marajant/DeepLearning/blob/master/Lab1/Documentation/image%202.PNG)
 
-![image 3](https://github.com/marajant/DeepLearning/blob/master/Lab1/Documentation/image%203.png)
+![image 3](https://github.com/marajant/DeepLearning/blob/master/Lab1/Documentation/image%203.PNG)
 ![image 4](https://github.com/marajant/DeepLearning/blob/master/Lab1/Documentation/image%204.png)
 ## Introduction
 ## Objectives
