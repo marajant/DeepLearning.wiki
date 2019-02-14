@@ -2,6 +2,12 @@
 
 #### This lab will test our understanding of our python skills so far. These skills will be crucial when it comes to this deep learning course. In order to create neural networks we must understand the basics.
 
+![image 1](https://github.com/marajant/DeepLearning/blob/master/Lab1/Documentation/image%201.png)
+
+![image 2](https://github.com/marajant/DeepLearning/blob/master/Lab1/Documentation/image%203.png)
+
+![image 3](https://github.com/marajant/DeepLearning/blob/master/Lab1/Documentation/image%203.png)
+![image 4](https://github.com/marajant/DeepLearning/blob/master/Lab1/Documentation/image%204.png)
 ## Introduction
 ## Objectives
 ## Approaches/Methods
