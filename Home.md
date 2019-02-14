@@ -14,6 +14,11 @@
 ![image 5-1](https://github.com/marajant/DeepLearning/blob/master/Lab1/Documentation/image%205-1.png)
 
 ![image 5-2](https://github.com/marajant/DeepLearning/blob/master/Lab1/Documentation/image%205-2.png)
+
+![image 6-1](https://github.com/marajant/DeepLearning/blob/master/Lab1/Documentation/image%206-1.png)
+
+![image 6-2](https://github.com/marajant/DeepLearning/blob/master/Lab1/Documentation/image%206-2.png)
+
 ## Introduction
 ## Objectives
 ## Approaches/Methods
