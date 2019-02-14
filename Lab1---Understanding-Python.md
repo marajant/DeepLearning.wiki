@@ -28,4 +28,6 @@
 
 ![video](https://github.com/marajant/DeepLearning/blob/master/Lab1/Documentation/Screen%20Recording%202019-02-13%20at%209.07.48%20PM.mov) 
 
+[video](https://www.youtube.com/watch?v=vwhkQ1qL_ZU&t=43s)
+
 #### In order to show our understanding of tuples and lists, we passed in a list and of values that we have learned this far include utilizing tuples, lists, dictionaries, getting input from the use,python programming.
