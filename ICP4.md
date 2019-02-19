@@ -1,3 +1,4 @@
+[img](https://github.com/marajant/DeepLearning/blob/master/ICP4/Documentation/Capture.PNG)
 # Machine learning
 
 ![img1]
