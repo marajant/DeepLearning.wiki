@@ -1,10 +1,10 @@
 #### This lab will test our understanding of our python skills so far. These skills will be crucial when it comes to this deep learning course. In order to create neural networks we must understand the basics.
 
 ![image 1](https://github.com/marajant/DeepLearning/blob/master/Lab1/Documentation/image%201.png)
-#### This initial image demonstrates how we can utilize user input to perform a task such as a banking system.
+####This initial image demonstrates how we can utilize user input to perform a task such as a banking system.
 
 ![image 2](https://github.com/marajant/DeepLearning/blob/master/Lab1/Documentation/image%202.PNG)
-#### This image shows the ability to sort through a given tuple of lists and place the items in a dictionary using a for loop.
+#### We were given a list of tuples This image shows the ability to sort through a given tuple of lists and place the items in a dictionary using a for loop.
 
 ![image 3](https://github.com/marajant/DeepLearning/blob/master/Lab1/Documentation/image%203.PNG)
 #### This next portion takes a user input and turns it into a list, this gives the ability to use the properties of lists allowing us to compare the contents of each list.
