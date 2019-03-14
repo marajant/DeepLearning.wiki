@@ -1,15 +1,15 @@
-## Applying Naive Bayes, SVM and KNN
+## Naive Bayes, SVM and KNN
 ![Classification](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/classification.png)
 
 ### using the [abalone](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/abalone.csv) data set. We applied three different classification algorithms to see the accuracy of each in classifying the correct age of abalone shelfish.
 
-## Applying K-Means
+## K-Means
 
 ![K-means](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/clustering.png)
 
 ### using the [ wine quality](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/winequality-white.csv) data set we applied the K-means classifier
 
-## Using Natural Language techniques
+## Natural Language techniques
 ![tokenization](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/Q3_Tokenization_lemmetization.PNG)
 
 ### Using the NLTK (Naturral Language Tool Kit) we tokenized the given [input file](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/nlp_input.txt) into words, then we used Lemmatization to find the roots words of each tokenized word.
@@ -22,7 +22,7 @@
 
 ### First we transformed our given input file to an array. Then used a function to sort and print out the trigrams that repeated as well as the count of each one. Lastly we took the top ten most repeated 
 
-## Multi - regression 
+## Multi-regression 
 
 ![regression](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/regression.png)
 
