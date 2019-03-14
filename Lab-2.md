@@ -1,11 +1,14 @@
 ## Applying Naive Bayes, SVM and KNN
-###
+![Classification](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/classification.png)
+
+### using the [abalone](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/abalone.csv) data set. We applied three different classification algorithms to see the accuracy of each in classifying the correct age of abalone shelfish.
+
 ## Applying K-Means
 
 ## Using Natural Language techniques
 ![tokenization](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/Q3_Tokenization_lemmetization.PNG)
 
-### Using the NLTK (Naturral Language Tool Kit) we tokenized the given input file into words, then we used Lemmatization to find the roots words of each tokenized word.
+### Using the NLTK (Naturral Language Tool Kit) we tokenized the given [input file](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/nlp_input.txt) into words, then we used Lemmatization to find the roots words of each tokenized word.
 
 ![Trigram](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/Q3_Trigrams.PNG)
 
