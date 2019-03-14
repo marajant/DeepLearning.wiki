@@ -26,4 +26,4 @@
 
 ![regression](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/regression.png)
 
-### using the [basketball](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/basketball_csv.csv) data set we created. we applied the regression algorithm 
+### using the [basketball](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/basketball_csv.csv) data set we created. We applied the regression algorithm and gathered its performance which was indicated by the error R^2 and the RMSE. The data set came pretty clean since it was created in turn providing great performance and leaving no need to EDA. 
