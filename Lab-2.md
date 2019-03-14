@@ -5,6 +5,10 @@
 
 ## Applying K-Means
 
+![K-means](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/clustering.png)
+
+### using the [ wine quality](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/winequality-white.csv) data set we applied the K-means classifier
+
 ## Using Natural Language techniques
 ![tokenization](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/Q3_Tokenization_lemmetization.PNG)
 
@@ -19,3 +23,7 @@
 ### First we transformed our given input file to an array. Then used a function to sort and print out the trigrams that repeated as well as the count of each one. Lastly we took the top ten most repeated 
 
 ## Multi - regression 
+
+![regression](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/regression.png)
+
+###
