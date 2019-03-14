@@ -5,6 +5,14 @@
 ## Using Natural Language techniques
 ![tokenization](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/Q3_Tokenization_lemmetization.PNG)
 
+### Using the NLTK (Naturral Language Tool Kit) we tokenized the given input file into words, then we used Lemmatization to find the roots words of each tokenized word.
+
 ![Trigram](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/Q3_Trigrams.PNG)
+
+### Using the NLTK once again we tokenized the input file then used the Ngrams property to create trigrrams of the given input file.
+ 
 ![Trigram Count](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/Q3_Trigrams.PNG)
+
+### First we transformed our given input file to an array. Then used a function to sort and print out the trigrams that repeated as well as the count of each one. Lastly we took the top ten most repeated 
+
 ## Multi - regression 
