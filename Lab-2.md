@@ -1,7 +1,7 @@
 ## Naive Bayes, SVM and KNN
 ![Classification](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/classification.png)
 
-### using the [abalone](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/abalone.csv) data set. We applied three different classification algorithms to see the accuracy of each in classifying the correct age of abalone shelfish.
+### using the [abalone](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/abalone.csv) data set we first dropped sex of the shellfish because was adding no value. Then we split the data into a training and test set. That way we can apply three different classification algorithms to see the performance of each in classifier on this data set. The Naive bayes and SVC classifiers had the best and equivalent scores of 0.9982...
 
 ## K-Means
 
