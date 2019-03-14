@@ -26,4 +26,4 @@
 
 ![regression](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/regression.png)
 
-###
+### using the [basketball](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/basketball_csv.csv) data set we created. we applied the regression algorithm 
