@@ -7,7 +7,7 @@
 
 ![K-means](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/clustering.png)
 
-### using the [ wine quality](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/winequality-white.csv) data set we applied the K-means classifier
+### using the [ wine quality](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/winequality-white.csv) data set we applied the K-means classifier to generate clusters of unlabeled data. Then we plotted the clusters so it is easy to visualize as well as using the elbow method to compute the silhouette score. After doing so and tying different values of K, we found that the best K=2 was the optimum number for the best performance.
 
 ## Natural Language techniques
 ![tokenization](https://github.com/marajant/DeepLearning/blob/master/Lab2/Documentation/Q3_Tokenization_lemmetization.PNG)
